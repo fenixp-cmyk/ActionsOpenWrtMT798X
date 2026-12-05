@@ -4,7 +4,7 @@
    clx s20l s20m S20P
 说明：
      
-     基immortalwrt的闭源带WIFI硬件加速不带docker固件
+     基immortalwrt的闭源带WIFI硬件加速带docker固件
      默认地址：192.168.2.1 密码：无，直接回车
      openwrt25.12最新的APK包格式（注意非android的APK，同名而已）
 - 感谢 https://github.com/yhlh9982/
